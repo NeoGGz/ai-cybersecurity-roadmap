@@ -1,0 +1,19 @@
+# Environment & Secrets (NEVER commit API keys or credentials)
+.env
+.env.*
+*.pem
+*.key
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
